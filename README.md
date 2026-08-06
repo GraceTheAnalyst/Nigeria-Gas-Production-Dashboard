@@ -2,6 +2,19 @@
 
 A Power BI dashboard analyzing five years of Nigeria's gas production, flaring, utilization, and sales data to track efficiency and allocation patterns.
 
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Key Insights](#key-insights)
+- [Data Source](data-source)
+- [Process](process)
+- [Tools Used](Tools-used)
+- [Dashboard Preview](dashboard-preview)
+- [What The Data Shows](what-the-data-shows)
+
+---
+
 ## Project Overview
 
 Nigeria's oil and gas sector reports monthly gas production, flaring, and utilization figures. This project cleans and combines five years of data (2021-2025) into a single model and builds a dashboard to answer one core question: **is Nigeria getting better at using the gas it produces, instead of flaring it off?**
